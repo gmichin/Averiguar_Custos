@@ -3,7 +3,7 @@ import numpy as np
 from pathlib import Path
 
 # Definindo os caminhos dos arquivos
-csv_path = r"C:\Users\win11\VOG\AD - Documentos\Custos Médios\2026\Dezembro\ev031226.csv"
+csv_path = r"C:\Users\win11\VOG\AD - Documentos\Custos Médios\2026\Dezembro\ev041226.csv"
 xlsx_path = r"Z:\hor\arquivos\mario\CONTROLE DE NOTAS ATUALIZADO ATUAL.xlsx"
 output_path = str(Path.home() / "Downloads" / "Averiguar_Custos (EV x NOTA).xlsx")
 
@@ -86,7 +86,7 @@ produtos_verificar_nao_encontrados = {
     '7018': 28.2, '4082': 16, '2083': 15.53, '865': 9.98, '4058': 21.9, 
     '4081': 8.33, '7014': 29.8, '4084': 27.13, '4114': 32.71, '7022': 37.8,
     '7013': 4.86, '922': 29, '4118': 33.5, '1335': 29, '7016': 7.9,
-    '4059': 8.16, '4125': 11, '7019': 9.2
+    '4059': 8.16, '4125': 11, '7019': 9.2, '4124': 60
     }
 
 # Juntando todos os valores de referência
