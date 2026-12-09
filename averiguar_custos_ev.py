@@ -3,7 +3,7 @@ import numpy as np
 from pathlib import Path
 
 # Definindo os caminhos dos arquivos
-csv_path = r"C:\Users\win11\VOG\AD - Documentos\Custos Médios\2026\Dezembro\ev081226.csv"
+csv_path = r"C:\Users\win11\VOG\AD - Documentos\Custos Médios\2026\Dezembro\ev091226.csv"
 xlsx_path = r"Z:\hor\arquivos\mario\CONTROLE DE NOTAS ATUALIZADO ATUAL.xlsx"
 output_path = str(Path.home() / "Downloads" / "Averiguar_Custos (EV x NOTA).xlsx")
 
@@ -85,7 +85,7 @@ produtos_verificar_nao_encontrados = {
     '1181': 33.61, '4090': 25.21, '1501': 13.9, '4089': 31.25, '3333': 38.5,
     '7018': 28.2, '4082': 16, '2083': 15.53, '865': 9.98, '4058': 21.9, 
     '4081': 8.33, '7014': 29.8, '4084': 26.5, '4114': 32.71, '7022': 37.8,
-    '7013': 4.86, '922': 29, '4118': 33.5, '1335': 29, '7016': 7.9,
+    '7013': 4.7, '922': 29, '4118': 33.5, '1335': 29, '7016': 7.9,
     '4059': 8.16, '4125': 11, '7019': 9.2, '4124': 60, '6077': 35.5
     }
 
