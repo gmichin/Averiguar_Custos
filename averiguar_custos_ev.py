@@ -11,13 +11,13 @@ import pandas as pd
 from openpyxl import load_workbook
 
 # ================================================================ caminhos
-csv_path    = r"C:\Users\win11\VOG\AD - Documentos\Custos Médios\2026\Dezembro\ev101226.csv"
+csv_path    = r"C:\Users\win11\VOG\AD - Documentos\Custos Médios\2026\Dezembro\ev111226.csv"
 xlsx_path   = r"Z:\hor\arquivos\mario\CONTROLE DE NOTAS ATUALIZADO ATUAL.xlsx"
 output_path = str(Path.home() / "Downloads" / "Averiguar_Custos (EV x NOTA).xlsx")
 
 # ================================================================ dicionários
 produtos_especiais_originais = {
-    '700': 21.08,
+    '700': 21.33,
     '845': 11.15, '809': 9.3, '1452': 11.15, '1428': 11.15,
     '1446': 11.16, '755': 12.5, '848': 11.16, '1433': 11.16, '1095': 11.16,
     '1448': 6.33, '817': 5.11, '849': 6.33, '1430': 6.33,
